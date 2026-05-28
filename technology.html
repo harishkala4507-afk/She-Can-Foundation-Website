@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Technology Training | She Can Foundation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    overflow-x:hidden;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:100px 8%;
+
+    background:
+    linear-gradient(rgba(15,23,42,0.75),rgba(15,23,42,0.85)),
+    url('technology.jpg');
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* layout */
+
+.hero-container{
+    max-width:1300px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    gap:60px;
+}
+
+/* TEXT */
+
+.hero-text{
+    flex:1;
+    color:white;
+
+    animation:fadeLeft 1s ease;
+}
+
+.badge{
+    display:inline-block;
+
+    padding:10px 20px;
+
+    border-radius:50px;
+
+    background:rgba(255,255,255,0.12);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    margin-bottom:25px;
+
+    font-size:14px;
+}
+
+.hero-text h1{
+    font-size:64px;
+
+    line-height:1.1;
+
+    margin-bottom:20px;
+}
+
+.hero-text h1 span{
+    color:#ec4899;
+}
+
+.hero-text p{
+    font-size:18px;
+
+    color:#e5e7eb;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+}
+
+/* BUTTON (same theme as homepage) */
+
+.hero-btn{
+    display:inline-block;
+
+    padding:16px 34px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    background:linear-gradient(to right,#9333ea,#ec4899);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:0.4s ease;
+}
+
+.hero-btn:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 35px rgba(236,72,153,0.3);
+}
+
+/* IMAGE */
+
+.hero-image{
+    flex:1;
+
+    animation:fadeRight 1s ease;
+}
+
+.hero-image img{
+    width:100%;
+
+    border-radius:30px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,0.4);
+}
+
+/* ================= FEATURES ================= */
+
+.features{
+    padding:100px 8%;
+
+    background:#f8fafc;
+}
+
+/* heading */
+
+.features h2{
+    text-align:center;
+
+    font-size:52px;
+
+    color:#111827;
+
+    margin-bottom:15px;
+}
+
+.features p{
+    text-align:center;
+
+    max-width:750px;
+
+    margin:auto auto 60px;
+
+    color:#666;
+
+    line-height:1.9;
+}
+
+/* cards */
+
+.feature-container{
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+}
+
+/* card */
+
+.feature-card{
+    background:white;
+
+    padding:40px 30px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.06);
+
+    transition:0.4s ease;
+}
+
+.feature-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 20px 50px rgba(147,51,234,0.15);
+}
+
+/* icon */
+
+.icon{
+    width:80px;
+    height:80px;
+
+    margin:auto auto 20px;
+
+    border-radius:50%;
+
+    background:linear-gradient(to right,#9333ea,#ec4899);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:35px;
+
+    color:white;
+}
+
+/* text */
+
+.feature-card h3{
+    font-size:26px;
+
+    color:#111827;
+
+    margin-bottom:12px;
+}
+
+.feature-card p{
+    color:#666;
+
+    line-height:1.8;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    padding:100px 8%;
+
+    text-align:center;
+
+    background:
+    linear-gradient(rgba(15,23,42,0.9),rgba(15,23,42,0.9)),
+    url('technology.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+}
+
+.cta h2{
+    font-size:55px;
+
+    margin-bottom:20px;
+}
+
+.cta p{
+    max-width:800px;
+
+    margin:auto auto 40px;
+
+    color:#e5e7eb;
+
+    line-height:1.9;
+}
+
+.cta-btn{
+    display:inline-block;
+
+    padding:16px 34px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    background:linear-gradient(to right,#9333ea,#ec4899);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:0.4s ease;
+}
+
+.cta-btn:hover{
+    transform:translateY(-6px);
+}
+
+/* FOOTER */
+
+footer{
+    background:#111827;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeLeft{
+    from{
+        opacity:0;
+        transform:translateX(-60px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes fadeRight{
+    from{
+        opacity:0;
+        transform:translateX(60px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1050px){
+    .hero-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:45px;
+    }
+}
+
+@media(max-width:750px){
+    .hero-text h1{
+        font-size:34px;
+    }
+
+    .features h2,
+    .cta h2{
+        font-size:32px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-container">
+
+        <div class="hero-text">
+
+            <div class="badge">
+                💻 Technology Training Program
+            </div>
+
+            <h1>
+                Learn Skills for<br>
+                A Better <span>Future</span>
+            </h1>
+
+            <p>
+                We train women in coding, web development,
+                digital skills and career building using modern tools.
+            </p>
+
+            <a href="#features" class="hero-btn">
+                Explore Program
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="tech.avif" alt="Tech Training">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="features" id="features">
+
+    <h2>What You Will Learn</h2>
+
+    <p>
+        Industry-ready skills to build your career in technology.
+    </p>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+
+            <div class="icon">🌐</div>
+
+            <h3>Web Development</h3>
+
+            <p>HTML, CSS, JavaScript & modern UI design.</p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="icon">📱</div>
+
+            <h3>Digital Skills</h3>
+
+            <p>Marketing, social media & online tools.</p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="icon">⚙️</div>
+
+            <h3>Backend Basics</h3>
+
+            <p>APIs, databases & server concepts.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <h2>Start Your Tech Journey Today</h2>
+
+    <p>
+        Join our mission to empower women through technology.
+    </p>
+
+    <a href="index.html" class="cta-btn">
+        Back To Home
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    © 2026 She Can Foundation | All Rights Reserved
+</footer>
+
+</body>
+</html>
